@@ -1,7 +1,7 @@
     import React, { useState, useEffect, useCallback } from 'react';
     import {
         Card, CardBody, CardHeader, Button, Input, Table, TableHeader, TableColumn,
-        TableBody, TableRow, TableCell, Chip, Modal, ModalContent, ModalHeader,
+        TableBody, TableRow, TableCell, Chip, Modal, ModalContent, ModalHeader, ModalBody,
     } from '@heroui/react';
     import { SearchIcon, PlusIcon, EyeIcon, RefreshCwIcon } from 'lucide-react';
     import { StockMovementForm } from '../components/StockMovementForm';
@@ -175,7 +175,16 @@
                 <Modal isOpen={isDetailsModalOpen} onClose={() => setIsDetailsModalOpen(false)}>
                     <ModalContent>
                         <ModalHeader>Detalhes da Movimentação</ModalHeader>
-                        { }
+                        <ModalBody>
+                            {selectedMovement && (
+                                <div className="space-y-2">
+                                    <p><strong>Produto:</strong> {selectedMovement.product.name}</p>
+                                    <p><strong>Tipo:</strong> {selectedMovement.type}</p>
+                                    <p><strong>Quantidade:</strong> {selectedMovement.quantity}</p>
+                                    <p><strong>Motivo:</strong> {selectedMovement.reason}</p>
+                                </div>
+                            )}
+                        </ModalBody>
                     </ModalContent>
                 </Modal>
 

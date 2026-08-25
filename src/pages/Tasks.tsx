@@ -86,7 +86,7 @@ export const Tasks: React.FC = () => {
         const task = tasks.find(t => t.id === id);
         if (!task) return;
 
-        const newStatus = task.status === 'pending' ? 'completed' : 'pending';
+        const newStatus: Task['status'] = task.status === 'pending' ? 'completed' : 'pending';
         const updatedTask = {
             ...task,
             status: newStatus,

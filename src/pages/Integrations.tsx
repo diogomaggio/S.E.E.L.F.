@@ -6,7 +6,6 @@ import {
   CardHeader,
   Button,
   Input,
-  Textarea,
   Switch,
   Divider,
   Chip,
@@ -36,7 +35,6 @@ import {
   PlugIcon,
   SettingsIcon,
   CheckCircleIcon,
-  XCircleIcon,
   AlertTriangleIcon,
   RefreshCwIcon,
   PlayIcon,
@@ -45,14 +43,10 @@ import {
   EyeOffIcon,
   CopyIcon,
   ExternalLinkIcon,
-  ShoppingCartIcon,
-  GlobeIcon,
-  KeyIcon,
   ClockIcon,
   TrendingUpIcon,
   BookOpenIcon,
   HelpCircleIcon,
-  ZapIcon,
 } from 'lucide-react';
 
 // Tipos para integrações

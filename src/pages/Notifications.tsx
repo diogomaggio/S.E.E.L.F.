@@ -6,7 +6,6 @@ import {
     CardHeader,
     Button,
     Divider,
-    Chip,
     Tabs,
     Tab,
     Dropdown,

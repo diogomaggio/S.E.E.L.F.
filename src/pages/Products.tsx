@@ -2,7 +2,6 @@ import React, { useState, useEffect, useMemo } from 'react';
 import {
     Card,
     CardBody,
-    CardHeader,
     Button,
     Input,
     Select,
@@ -15,7 +14,6 @@ import {
     TableCell,
     Chip,
     Pagination,
-    Divider,
     Dropdown,
     DropdownTrigger,
     DropdownMenu,
@@ -26,7 +24,6 @@ import {
 import {
     PlusIcon,
     SearchIcon,
-    FilterIcon,
     UploadIcon,
     MoreVerticalIcon,
     EditIcon,

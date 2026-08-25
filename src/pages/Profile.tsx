@@ -1,11 +1,11 @@
 // src/pages/Profile.tsx
 import React, { useEffect, useState } from 'react';
 import {
-    Card, CardBody, CardHeader, Button, Input, Divider, Chip, Avatar, Progress, Listbox, ListboxItem, Spinner
+    Card, CardBody, CardHeader, Button, Input, Divider, Chip, Avatar, Progress, Spinner
 } from '@heroui/react';
 import {
-    UserIcon, MailIcon, ShieldCheckIcon, TrophyIcon, HistoryIcon,
-    TrendingUpIcon, CameraIcon, BoxIcon, CheckCircleIcon, StarIcon
+    UserIcon, MailIcon, ShieldCheckIcon, TrophyIcon,
+    CameraIcon, BoxIcon, CheckCircleIcon, StarIcon
 } from 'lucide-react';
 import { useAuth } from '../contexts/AuthContext';
 import { getUserAchievements } from '../services/api';

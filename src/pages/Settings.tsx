@@ -28,18 +28,15 @@ import {
     Badge,
 } from '@heroui/react';
 import {
-    SettingsIcon,
     UsersIcon,
     ShieldCheckIcon,
     BuildingIcon,
-    BellIcon,
     TrophyIcon,
     PlusIcon,
     MoreVerticalIcon,
     UserPlusIcon,
     Trash2Icon,
     EditIcon,
-    PackageIcon,
     KeyRoundIcon,
     PaletteIcon,
 } from 'lucide-react';
@@ -92,8 +89,8 @@ const mockAchievements = [
 ];
 
 export const Settings: React.FC = () => {
-    const [users, setUsers] = useState(mockUsers);
-    const [achievements, setAchievements] = useState(mockAchievements);
+    const [users] = useState(mockUsers);
+    const [achievements] = useState(mockAchievements);
 
     const getRoleChipColor = (role: string) => {
         if (role === 'ADMIN') return 'primary';

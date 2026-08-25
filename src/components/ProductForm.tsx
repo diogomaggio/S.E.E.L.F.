@@ -15,7 +15,7 @@ import {
     CardBody,
     Image,
 } from '@heroui/react';
-import { PlusIcon, ImageIcon } from 'lucide-react';
+import { ImageIcon } from 'lucide-react';
 import { Product } from '../types';
 
 interface ProductFormProps {

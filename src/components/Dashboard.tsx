@@ -217,21 +217,21 @@ export const Dashboard: React.FC<DashboardProps> = ({
                     <TableRow key={movement.id}>
                       <TableCell>
                         <div>
-                          <p className="text-sm font-medium">{movement.productName}</p>
-                          <p className="text-xs text-default-500">{movement.productSku}</p>
+                          <p className="text-sm font-medium">{movement.product.name}</p>
+                          <p className="text-xs text-default-500">{movement.product.sku}</p>
                         </div>
                       </TableCell>
                       <TableCell>
                         <Chip
-                          color={movement.type === 'IN' || movement.type === 'ENTRADA' ? 'success' : 'danger'}
+                          color={movement.type === 'ENTRADA' ? 'success' : 'danger'}
                           size="sm"
                           variant="flat"
                         >
-                          {movement.type === 'IN' || movement.type === 'ENTRADA' ? 'Entrada' : 'Saída'}
+                          {movement.type === 'ENTRADA' ? 'Entrada' : 'Saída'}
                         </Chip>
                       </TableCell>
                       <TableCell className="font-medium">
-                        {movement.type === 'IN' || movement.type === 'ENTRADA' ? '+' : '-'}{movement.quantity}
+                        {movement.type === 'ENTRADA' ? '+' : '-'}{movement.quantity}
                       </TableCell>
                       <TableCell className="text-xs">
                         {formatDate(movement.timestamp)}
